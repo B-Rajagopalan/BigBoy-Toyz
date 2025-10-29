@@ -1,0 +1,6 @@
+INSERT INTO Product (name, description, brand, price, category, release_date, available, quantity, image_name, image_type) VALUES
+('Dominar 400', 'Power cruiser, dual-channel ABS', 'Bajaj', 230000, 'Sports Tourer', '2024-05-15', true, 50, 'dummy.jpg', 'https://imgd.aeplcdn.com/1280x720/n/cw/ec/114423/dominar-400-right-side-view-2.png?isig=0'),
+('Triumph Speed 400', 'Neo-retro roadster with modern tech', 'Triumph', 233754, 'Roadster', '2025-09-20', true, 40, 'dummy.jpg', 'https://imgd.aeplcdn.com/1056x594/n/ig7e8fb_1819065.jpg?q=80'),
+('RE Himalayan 450', 'Adventure-oriented, switchable ABS', 'Royal Enfield', 330000, 'Adventure Touring', '2024-11-10', true, 20, 'dummy.jpg', 'https://imgd.aeplcdn.com/1280x720/n/cw/ec/110431/himalayan-right-side-view-6.png?isig=0'),
+('Harley Davidson X440', 'Affordable cruiser, comfortable highway rides', 'Harley Davidson', 239000, 'Cruiser', '2024-07-01', true, 10, 'dummy.jpg', 'https://imgd.aeplcdn.com/1280x720/n/cw/ec/145655/x440-right-side-view-15.jpeg?isig=0'),
+('Pulsar NS400Z', 'Liquid-cooled engine, projector headlamps', 'Bajaj', 192794, 'Naked Street/Sport', '2025-04-20', true, 70, 'dummy.jpg', 'https://cdn.bajajauto.com/en-lk/-/media/globalbajajauto/common-media/product-detail-page-banners/pulsar/pulsar-ns-400-z.webp');
